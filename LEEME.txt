@@ -1,17 +1,34 @@
-CASTELLÓN LAB DENTAL — VERSIÓN INICIAL
+CASTELLÓN LAB DENTAL — VERSIÓN 2 DE PRUEBA
 
-Esta carpeta contiene un prototipo PWA inicial:
-- Panel principal con indicadores.
-- Registro básico de órdenes con número CLD-0001, CLD-0002...
-- Estado de cada orden y cálculo de saldo.
-- Diseño adaptable a teléfonos Android.
-- Guarda los registros localmente en el navegador de este dispositivo.
+CONTENIDO
+- index.html: estructura de la aplicación.
+- styles.css: diseño adaptable a teléfono.
+- app.js: registro local de órdenes, clientes, inventario, gastos y empleados.
+- manifest.json y sw.js: soporte básico para instalar como aplicación web.
 
-IMPORTANTE:
-Esta versión todavía NO tiene:
-- Inicio de sesión ni permisos de administradores/empleados.
-- Sincronización en la nube.
-- Almacenamiento de fotografías.
-- Facturación ni módulos completos de inventario, gastos, empleados o reportes.
+IMPORTANTE
+Esta versión todavía NO está conectada a Firebase.
+Los registros se guardan únicamente en el almacenamiento del navegador/dispositivo.
+No hay inicio de sesión, permisos para administradores/empleados, sincronización entre teléfonos,
+almacenamiento de fotografías ni reglas de seguridad.
+No ingresar datos reales ni información identificable de pacientes.
 
-No ingreses datos reales ni sensibles en esta versión de prueba. El siguiente paso será publicarla en un entorno de prueba y después conectarla correctamente a Firebase para habilitar usuarios y sincronización.
+ANTES DE ACTUALIZAR GITHUB
+1. Descargar y conservar una copia de los archivos actuales.
+2. Reemplazar los cinco archivos de la raíz del repositorio por los de este ZIP.
+3. Confirmar los cambios.
+4. Abrir la página de GitHub Pages y probar primero con datos ficticios.
+
+FUNCIONES DE ESTA VERSIÓN
+- Crear órdenes con numeración CLD-0001, etc.
+- Consultar órdenes y buscar por número, paciente o clínica.
+- Cambiar el estado de una orden.
+- Registrar pagos adicionales sin superar el saldo.
+- Imprimir un resumen sencillo de orden.
+- Registrar clínicas/clientes, materiales, gastos y empleados.
+- Ver totales acumulados básicos.
+- Descargar y restaurar un respaldo JSON local.
+
+NOTA
+La numeración automática de esta versión depende de los registros locales del dispositivo.
+No debe considerarse numeración central única hasta implementar Firebase.
