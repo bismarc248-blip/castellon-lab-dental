@@ -1,0 +1,17 @@
+CASTELLÓN LAB DENTAL — VERSIÓN INICIAL
+
+Esta carpeta contiene un prototipo PWA inicial:
+- Panel principal con indicadores.
+- Registro básico de órdenes con número CLD-0001, CLD-0002...
+- Estado de cada orden y cálculo de saldo.
+- Diseño adaptable a teléfonos Android.
+- Guarda los registros localmente en el navegador de este dispositivo.
+
+IMPORTANTE:
+Esta versión todavía NO tiene:
+- Inicio de sesión ni permisos de administradores/empleados.
+- Sincronización en la nube.
+- Almacenamiento de fotografías.
+- Facturación ni módulos completos de inventario, gastos, empleados o reportes.
+
+No ingreses datos reales ni sensibles en esta versión de prueba. El siguiente paso será publicarla en un entorno de prueba y después conectarla correctamente a Firebase para habilitar usuarios y sincronización.

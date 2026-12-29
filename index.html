@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123f4a">
+  <title>Castellón Lab Dental</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-mark">CLD</div>
+    <div><strong>Castellón Lab Dental</strong><small>Gestión del laboratorio</small></div>
+    <button id="menuBtn" class="menu-btn" aria-label="Abrir menú">☰</button>
+  </header>
+
+  <main class="wrap">
+    <section class="welcome">
+      <p class="eyebrow">PANEL PRINCIPAL</p>
+      <h1>Resumen del laboratorio</h1>
+      <p class="muted">Control de órdenes, pagos y actividad.</p>
+    </section>
+
+    <section class="stats" aria-label="Resumen">
+      <article class="stat"><span>Órdenes registradas</span><b id="ordersCount">0</b></article>
+      <article class="stat"><span>En proceso</span><b id="processCount">0</b></article>
+      <article class="stat"><span>Terminadas</span><b id="doneCount">0</b></article>
+      <article class="stat"><span>Saldo por cobrar</span><b id="balanceTotal">C$ 0.00</b></article>
+    </section>
+
+    <section class="panel">
+      <div class="section-head">
+        <div><p class="eyebrow">TRABAJO DIARIO</p><h2>Órdenes recientes</h2></div>
+        <button class="primary" id="newOrderBtn">＋ Nueva orden</button>
+      </div>
+      <div id="ordersList" class="empty">Todavía no hay órdenes registradas.</div>
+    </section>
+
+    <section class="quick-links">
+      <button class="tile" data-module="Clientes"><span>♙</span><b>Clínicas y clientes</b><small>Registro de clientes</small></button>
+      <button class="tile" data-module="Inventario"><span>▦</span><b>Inventario</b><small>Materiales y existencias</small></button>
+      <button class="tile" data-module="Gastos"><span>₵</span><b>Gastos</b><small>Compras y combustible</small></button>
+      <button class="tile" data-module="Empleados"><span>♧</span><b>Empleados</b><small>Personal y salarios</small></button>
+      <button class="tile" data-module="Reportes"><span>▤</span><b>Reportes</b><small>Ingresos y gastos</small></button>
+      <button class="tile" data-module="Documentos"><span>▣</span><b>Documentos</b><small>Facturas y recibos</small></button>
+    </section>
+
+    <section class="notice">
+      <b>Versión inicial de prueba</b>
+      <p>Esta primera entrega es una maqueta funcional para probar el diseño y el registro básico en este dispositivo. Todavía no tiene cuentas de usuario ni sincronización en la nube.</p>
+    </section>
+  </main>
+
+  <dialog id="orderDialog">
+    <form id="orderForm" method="dialog">
+      <div class="dialog-head"><div><p class="eyebrow">NUEVO REGISTRO</p><h2>Crear orden dental</h2></div><button type="button" class="close" id="closeDialog">×</button></div>
+      <label>Clínica o dentista<input name="client" required placeholder="Nombre de la clínica o dentista"></label>
+      <label>Paciente<input name="patient" required placeholder="Nombre del paciente"></label>
+      <label>Trabajo solicitado<input name="work" required placeholder="Ej. Corona, prótesis, modelo..."></label>
+      <label>Fecha de entrega<input name="due" type="date"></label>
+      <div class="two">
+        <label>Total (C$)<input name="total" type="number" min="0" step="0.01" value="0"></label>
+        <label>Anticipo (C$)<input name="paid" type="number" min="0" step="0.01" value="0"></label>
+      </div>
+      <label>Estado
+        <select name="status">
+          <option>Recibido</option><option>Preparación</option><option>Producción</option>
+          <option>Revisión</option><option>Terminado</option><option>Entregado</option>
+        </select>
+      </label>
+      <button class="primary full" type="submit">Guardar orden</button>
+    </form>
+  </dialog>
+
+  <dialog id="infoDialog">
+    <div class="dialog-head"><h2 id="infoTitle">Módulo</h2><button class="close" id="closeInfo">×</button></div>
+    <p class="muted">Este módulo está contemplado en el proyecto. Lo construiremos después de probar el registro de órdenes.</p>
+    <button class="primary full" id="okInfo">Entendido</button>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
